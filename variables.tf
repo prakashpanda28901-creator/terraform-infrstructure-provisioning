@@ -1,0 +1,17 @@
+variable "aws_region" {
+
+  default = "us-east-1"
+
+}
+
+variable "instance_type" {
+
+  default = "t3.micro"
+
+}
+
+variable "bucket_name" {
+
+  type = string
+
+}

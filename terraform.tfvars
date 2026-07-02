@@ -1,0 +1,1 @@
+bucket_name="prakash-app-bucket-2026"
